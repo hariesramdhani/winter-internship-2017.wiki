@@ -1,0 +1,3 @@
+# Day 0 - January 17th 2017
+
+I started with reading the '[Entrez Programming Utilities Help](https://www.ncbi.nlm.nih.gov/books/NBK25501/)' from the GEO Programming Access page that Prof. Tunahan gave the other day, to get a grasp of what was that. I started designing the program in a piece of paper and implemented it on Python3, using three different libraries; _**re**_ for the regular expression job, _**argparse**_ for the argument parsing job and _**urllib**_ for requesting the xml from the NCBI GEO Database.

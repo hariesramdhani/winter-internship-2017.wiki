@@ -5,3 +5,5 @@ I started with reading the '[Entrez Programming Utilities Help](https://www.ncbi
 <p align="center">
   <img src="https://github.com/hariesramdhani/winter-internship-2017/blob/master/wikiImages/day%200/day0-1.png" width="500" alt="-h Ubuntu terminal"/>
 </p>
+
+On the 0th-Day, I 

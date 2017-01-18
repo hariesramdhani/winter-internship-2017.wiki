@@ -25,3 +25,5 @@ It is also possible that the query will return no result because such data sets 
 <p align="center">
   <img src="https://github.com/hariesramdhani/winter-internship-2017/blob/master/wikiImages/day%200/day0-5.png" width="500" alt="-h Ubuntu terminal"/>
 </p>
+
+**Features to be implemented on Day 1:** Give a short summary of each IDs and feature to download data sets through FTP directly from the terminal

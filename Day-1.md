@@ -16,4 +16,8 @@ Answering `yes` or `YES` or `Yes` will then ask the user the desired `UIDs` and 
 </p>
 At the moment the code has not been finished yet and also I'm still thinking to come up with a faster algorithm because I believe the execution time can be a lot faster
 
-**Note 1**: I'll continue writing this later on
+###Minor Changes and Addition of FTP Download
+<p align="center">
+  <img src="https://github.com/hariesramdhani/winter-internship-2017/blob/master/wikiImages/day%201/day1-4.png" width="500" alt="-h Ubuntu terminal"/>
+</p>
+Now the FTP works and some bugs are fixed, it will download the file to the specified directory or to the folder where the code is executed if the directory is not specified.

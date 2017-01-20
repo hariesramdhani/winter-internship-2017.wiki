@@ -1,6 +1,6 @@
 # Day 2 - January 19th 2017
 
-I started day 2 with fixing some bugs on the [code](https://github.com/hariesramdhani/winter-internship-2017/blob/master/codes/geoES.py). On day 2, I tried to learn how to analysis data stored the in GEO Database since I already finished my code to retrieve GEO DataSets. Here are the list of what I read (and what I watched):
+I started day 2 with fixing some bugs on the [code](https://github.com/hariesramdhani/winter-internship-2017/blob/master/src/geoES.py). On day 2, I tried to learn how to analysis data stored the in GEO Database since I already finished my code to retrieve GEO DataSets. Here are the list of what I read (and what I watched):
 * [Frequently Asked Questions - GEO](https://www.ncbi.nlm.nih.gov/geo/info/faq.html)
 * [DNA Microarray Technology](https://www.genome.gov/10000533/dna-microarray-technology)
 * [About Geo2R](https://www.ncbi.nlm.nih.gov/geo/info/geo2r.html)

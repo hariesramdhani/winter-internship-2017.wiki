@@ -1,4 +1,4 @@
-#Day 1 - January 18th 2017
+#Day 1 - January 18, 2017
 
 Today, I continued writing the [code](https://github.com/hariesramdhani/winter-internship-2017/blob/master/codes/geoES.py) and added two more implementations, eSummary and FTP. eSummary had been implemented to the code so instead of only printing out the `UIDs` as the output, it will also print out the title of the UIDs. FTP implementations hadn't been 100%ly done because I'm still trying to understand it by reading the [readme](ftp://ftp.ncbi.nlm.nih.gov/geo/README.txt). Also I spent like 30% of the time configuring [the repository](https://github.com/hariesramdhani/winter-internship-2017).
 

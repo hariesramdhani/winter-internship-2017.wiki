@@ -1,4 +1,4 @@
-# Day 3 - January 20th 2017
+# Day 3 - January 20, 2017
 
 Today I spent most of my time reading journals about RNA-seq and RNA-seq data analysis. I started the day by reading [A Quick Guide to Organizing Computational Biology Projects](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424) which then pushed me to reorganize my repository; I changed `codes` folder to [src](https://github.com/hariesramdhani/winter-internship-2017/tree/master/src) (short for `source codes`) and I also added [results](https://github.com/hariesramdhani/winter-internship-2017/tree/master/results) and [data](https://github.com/hariesramdhani/winter-internship-2017/tree/master/data) folders for storing results and data of my project in the future.
 

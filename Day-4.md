@@ -8,4 +8,4 @@ The other day I installed `edgeR` library of Bioconductor, a package that I will
   <img src="https://github.com/hariesramdhani/winter-internship-2017/blob/master/wikiImages/day%204/day4-1.png" width="500" alt="-h Ubuntu terminal"/>
 </p>
 
------------I started by learning a case study on how to
+I learned how to analyze the RNA-Seq of oral carcinomas vs matched normal tissue data (ref: edgeR User Guide pg.  43). Tried to solve the bioinformatics problem on [Bioinformatics Contest 7](contest.bioinf.me) and tried to contribute to [GEOparse](https://github.com/guma44/GEOparse) project in GitHub because I found that the project is very cool. 

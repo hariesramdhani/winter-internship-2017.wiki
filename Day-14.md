@@ -12,4 +12,8 @@ There are several modules that I use for the analysis (I explained it in the [no
 - Analyzed the genes with significant p-value and top ten genes with the highest p-value and with the highest fold changes
 - Compare the fold changes value between the intersection of the RNA-seq and MS3 proteomics data set.
 
-Today I also tried to learn how to generate `heatmaps` using `python-seaborn`. Took a look at the TOPGo and how can we visualize the results (which then I found that we cannot use TOPGo to visualize the data but we can use other R libraries). 
+Today I also tried to learn how to generate `heatmaps` using `python-seaborn`. Took a look at the TOPGo and how can we visualize the results (which then I found that we cannot use TOPGo to visualize the data but we can use other R libraries). Here are some of the things that I learned today:
+- How to perform gene ontology gsea using [Panther](www.pantherdb.org/). (I also tried to find the programmatic access way to Panther but couldn't find one)
+- I also found this thing called [Homer](http://homer.salk.edu/homer/microarray/go.html) which is also a tool for functional enrichment analysis for microarray data but I didn't use it
+- Because it's been a long time since the last time I used `python-seaborn` and other libraries that I used to perform the analysis, I mostly visited Stackoverflow to find the questions that are related with the problem that I experienced
+- I also found about Python's `GSEA` library but hadn't tried it yet

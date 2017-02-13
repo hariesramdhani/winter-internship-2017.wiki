@@ -7,3 +7,8 @@ Gene ontology enrichment analysis was performed using the web application in the
 The results of these analyses then are processed using Python `pandas`, `seaborn` and `matplotlib` library for the visualization of the heatmap. `math` library was used to calculate some mathematical operation, `re` for the works requiring regular expression and `os` for the `listdir()` function. Using GSEA, Molecular Function (`MF`), Biological Process (`BP`) and Cellular Component (`CC`) analyses were done.
 
 The results of the analysis of the MS3 Proteomics can be accessed from this [link](https://github.com/hariesramdhani/winter-internship-2017/blob/master/src/Proteomics%20Genes%20GO%20Enrichment%20Analysis.ipynb)
+
+- During the day, I also tried to identify the genes which are the intersection of MS3 Proteomics and RNA-seq data, what are their function and why out of the thousands (in RNA-seq data) and hundreds (in MS3 proteomics data) genes with low p-value only 10 of them are in common.
+- I also tried to re-manage the codes and convert it to object oriented code but didn't succeed but I ended up finding a better and efficient way to import the data to the ipython notebook
+- The hardest part was probably generating the heatmaps because I found that the color in heatmaps were less diverse so I tried to alter the color mode from linear to log but didn't succeed and at the end I decided to convert the p-value to the log<sub>10</sub> and it ended up looking better
+- I played with `DESeq2` again and tried to figure out how to analyze the Alzheimer's data that I also downloaded a long time ago (because I planned to compare the neurodegenerative diseases RNA-seq data)

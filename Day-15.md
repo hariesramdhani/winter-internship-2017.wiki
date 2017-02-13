@@ -1,1 +1,9 @@
 # Day 15 - February 7, 2017
+
+I started the day by reconfiguring my Github's repository because I feel like it's been a long time since the last time I really cared about my repository, I guessed that it needs a new look and it needed a better arrangement so I decided to reconfigure it. Today, I was also planning to perform the functional enrichment analysis (gene set enrichment analysis) for both of the RNA-seq and MS3 Proteomics data
+
+Gene ontology enrichment analysis was performed using the web application in the [*Broad Institute's Molecular Signature Database (MSigDB)*](http://software.broadinstitute.org/gsea/login.jsp;jsessionid=D4E7C89F9FAD3D013DA7360584637226) website. The data that were used are the proteomics data sets listed [here](https://github.com/hariesramdhani/winter-internship-2017/blob/master/data/protPDE.csv). This analysis was done in four steps; analysis of the first top 20 proteomics genes, then 50, then 100 and finally all of the genes with **qvalue < 0.05** (total of 283 genes).
+
+The results of these analyses then are processed using Python `pandas`, `seaborn` and `matplotlib` library for the visualization of the heatmap. `math` library was used to calculate some mathematical operation, `re` for the works requiring regular expression and `os` for the `listdir()` function. Using GSEA, Molecular Function (`MF`), Biological Process (`BP`) and Cellular Component (`CC`) analyses were done.
+
+The results of the analysis of the MS3 Proteomics can be accessed from this [link](https://github.com/hariesramdhani/winter-internship-2017/blob/master/src/Proteomics%20Genes%20GO%20Enrichment%20Analysis.ipynb)
